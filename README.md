@@ -2,6 +2,20 @@
 
 TravelBlueprint is a marketplace for digital travel guides for destinations in India. This project is built with a "free-first" model, allowing users to download free guides and later purchase paid guides.
 
+## Next Steps
+
+Now that the repository is set up, you can proceed with the following steps to get your application running:
+
+1.  **Install dependencies**
+2.  **Set up Supabase**
+3.  **Set up Cloudinary**
+4.  **Set up environment variables**
+5.  **Set the admin user**
+6.  **Run the development server**
+
+*Scroll down for detailed instructions on each of these steps.*
+
+
 ## Tech Stack
 
 - **Frontend**: Next.js (App Router), TypeScript, Tailwind CSS
@@ -75,6 +89,11 @@ TravelBlueprint is a marketplace for digital travel guides for destinations in I
      git push -u origin main
      ```
      *(Note: Replace `your-username` and `your-repository-name` with your actual details.)*
+     
+     **If the `git push` command fails**, it's likely because your remote repository was created with a default file (like a `README` or `LICENSE`). For this initial push, you can safely overwrite the remote repository with your local project by using the `--force` flag:
+     ```bash
+     git push -u origin main --force
+     ```
 
 2.  **Install dependencies:**
     ```bash
